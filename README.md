@@ -4,7 +4,7 @@ UT-Course
 
 I learned how to model both problems using **graphs**. The first is a **shortest path** problem. For the second, I could assign an hourly capacity to each connection and solve a **maximum flow** problem.
 
-*Each folder has its own README with the full list of topics and projects.*
+Each folder has its own README with the complete list of topics and projects.
 ---
 
 ## [Data Structures and Algorithms](./Data-Structures-and-Algorithms-Course/)
