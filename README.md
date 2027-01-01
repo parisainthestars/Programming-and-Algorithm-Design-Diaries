@@ -1,7 +1,5 @@
 # Programming-and-Algorithm-Design-Diaries
 
-چ
-This repository covers my coursework and projects in **programming, data structures, algorithm design, and database systems**.
 
 Each folder has its own README with the complete list of topics.
 
