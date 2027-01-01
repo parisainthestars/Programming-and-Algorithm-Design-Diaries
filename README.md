@@ -2,7 +2,12 @@
 
 UT-Course
 
-I learned how to model both problems using **graphs**. The first is a **shortest path** problem. For the second, I could assign an hourly capacity to each connection and solve a **maximum flow** problem.
+I learned how to model both problems using **graphs**. The first is a **shortest path** problem. For the second, I could assign an hourly capacity to each connection and solve a **maximum flow** problem. 
+
+
+Each folder has its own README with the complete list of topics.
+
+---
 
 ## [Data Structures and Algorithms](./Data-Structures-and-Algorithms-Course/)
 
@@ -19,4 +24,3 @@ In my **Data Structures** course, I learned how to organize data, choose an algo
 
 I learned how to use **recursion and backtracking** to explore possible solutions and how to work with containers and algorithms in the **C++ Standard Template Library (STL)**. I also practiced **modular design** in a metro navigation system and used **inheritance and polymorphism** to build an image filtering framework.
 
-*Each folder has its own README with the full list of topics and projects.*
