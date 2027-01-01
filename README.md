@@ -1,15 +1,13 @@
 # Programming-and-Algorithm-Design-Diaries
 
-UT-Course
-
-I learned how to model both problems using **graphs**. The first is a **shortest path** problem. For the second, I could assign an hourly capacity to each connection and solve a **maximum flow** problem. 
-
+چ
+This repository covers my coursework and projects in **programming, data structures, algorithm design, and database systems**.
 
 Each folder has its own README with the complete list of topics.
 
 ---
 
-## [Data Structures and Algorithms](./Data-Structures-and-Algorithms-Course/)
+## [Data Structures and Algorithms](./Data-Structure-and-Algorithms-Course/)
 
 In my **Data Structures** course, I learned how to organize data, choose an algorithm for a problem, and analyze its running time. After the data structures projects, we covered **Design of Algorithms** in the same course.
 
@@ -20,7 +18,15 @@ In my **Data Structures** course, I learned how to organize data, choose an algo
 - **Graphs and networks** — I learned BFS and DFS for graph traversal and Dijkstra’s algorithm for shortest paths. I also studied Prim’s and Kruskal’s algorithms for minimum spanning trees and Ford–Fulkerson for maximum flow.
 - **Complexity** — I learned to analyze recursive algorithms and use polynomial-time reductions to study NP-completeness.
 
+## [Introduction to Modern Database Systems](./Introduction-to-Modern-Database-Systems/)
+
+I completed [Saylor University’s CS403 course](https://learn.saylor.org/course/cs403) online and earned a **certificate of completion**. I wanted to understand how databases manage data beyond the data structures I had worked with in my programming courses.
+
+- **Database architecture** — I studied database management systems, data independence, indexing, and different database models.
+- **Relational database design** — I used entity-relationship diagrams to design tables and studied primary keys, foreign keys, and referential integrity.
+- **Relational algebra and normalization** — I worked with relational operations and functional dependencies and learned to normalize tables up to third normal form (3NF).
+- **SQL** — I practiced creating and modifying tables, writing queries with inner and outer joins, aggregating data, and managing transactions.
+
 ## [Object-Oriented Programming in C++](./Object-Oriented-Programming-Course/)
 
 I learned how to use **recursion and backtracking** to explore possible solutions and how to work with containers and algorithms in the **C++ Standard Template Library (STL)**. I also practiced **modular design** in a metro navigation system and used **inheritance and polymorphism** to build an image filtering framework.
-
